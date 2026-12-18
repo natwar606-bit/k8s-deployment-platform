@@ -1,5 +1,5 @@
 appName: web-app
-replicaCount: 2
+replicaCount: 3
 
 image:
   repository: natwar74/flask-k8s-app
