@@ -1,0 +1,23 @@
+appName: web-app
+replicaCount: 2
+
+image:
+  repository: natwar74/flask-k8s-app
+  tag: v2
+  pullPolicy: IfNotPresent
+
+containerPort: 5000
+
+service:
+  port: 80
+
+config:
+  APP_MESSAGE: "Hello from updated ConfigMap!"
+
+secretName: web-app-secret
+
+persistence:
+  size: 1Gi
+
+ingress:
+  className: traefik
