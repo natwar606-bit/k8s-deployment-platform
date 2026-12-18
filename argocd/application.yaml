@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/natwar606-bit/k8s-deployment-platform.git
-    targetRevision: helm-argocd
+    targetRevision: main
     path: helm/web-app
   destination:
     server: https://kubernetes.default.svc
